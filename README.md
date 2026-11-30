@@ -3,7 +3,7 @@ An experimental operating system written in **C#** using the **COSMOS Framework*
 
 ## 🚧 Under Construction
 * **Possible Bugs** - As NexusOS is developed by a single person, bugs and unfinished features may occur.
-* **Discontinued Development** - The system is not under development anymore, now we focus on NexusOS written from scratch.
+* **Discontinued Development** - The system is not under development anymore.
 * **Possible Changes** - Features, components and system behavior may change during development.
   
 [![Status](https://img.shields.io/badge/STATUS-DISCONTINUED%20[NEW%20VERSION%20IN%20DEVELOPMENT]-8B5CF6?style=for-the-badge)](https://github.com/ogbebu/NexusOS)
